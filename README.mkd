@@ -1,0 +1,16 @@
+
+#streamlit hello
+
+#streamlit run main.py
+
+Crear entorno Virtual.
+
+Activar el entorno virtual.
+
+instalar: pip install -qU streamlit
+
+despues de instalar correr en la terminal: streamlit hello (esto es para probar que este funcionando, pide un correro y abre un hello world)
+
+instalar modelo
+
+el programa corre con: streamlit run main.py
